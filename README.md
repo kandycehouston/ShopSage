@@ -1,1 +1,1 @@
-# EtsyhShop
+# ShopSage
